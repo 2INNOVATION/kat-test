@@ -1,0 +1,14 @@
+# Lettura del connettore Microsoft 365 (read_resource), 01/12/2026
+# File: Ore Cedro_Progetto 2Innovation.xlsx, OneDrive del Content Manager (finto), cartella «File di chat di Microsoft Teams»
+# Il foglio non ha l'anno nelle date: ott e nov sono del 2026.
+## Sheet: Ore_Cedro — 10 rows × 32 columns (A2:AF11)
+data	05-ott	06-ott	07-ott	08-ott	09-ott	10-ott	11-ott	12-ott	13-ott	14-ott	15-ott	16-ott	17-ott	18-ott	19-ott	20-ott	21-ott	22-ott	23-ott	24-ott	25-ott	26-ott	27-ott	28-ott	29-ott	30-ott	31-ott	TOT
+ore sala UASS	3	3	3	0	0	0	0	0	3	0	3	3	8	0	3	0	3	3	5	0	0	3	3	3	3	3,5	0	55,5
+ore 2Innovation	3	3	5	0	0	0	0	0	3	0	3	3	0	0	3	0	4	4	3	0	0	3	3	5	3	4,5	0	52,5
+tot	6	6	8	0	0	0	0	0	6	0	6	6	8	0	6	0	7	7	8	0	0	6	6	8	6	8	0	108
+
+
+data	01-nov	02-nov	03-nov	04-nov	05-nov	06-nov	07-nov	08-nov	09-nov	10-nov	11-nov	12-nov	13-nov	14-nov	15-nov	16-nov	17-nov	18-nov	19-nov	20-nov	21-nov	22-nov	23-nov	24-nov	25-nov	26-nov	27-nov	28-nov	29-nov	30-nov	TOT
+ore sala UASS	0	3	5	0	3	3	0	8	4	3	3	0	0	6	8	0	3,5	3	3	3	6	0									56,5
+ore 2Innovation	0	4	3	0	3	4	0	0	2	4	4	0	0	0	0	0	2,5	3	3	3	0	0	2,5	3	3	3	3				43
+tot	0	7	8	0	6	7	0	8	6	7	7	0	0	6	8	0	6	6	6	6	6	0	2,5	3	3	3	3	0	0	0	99,5

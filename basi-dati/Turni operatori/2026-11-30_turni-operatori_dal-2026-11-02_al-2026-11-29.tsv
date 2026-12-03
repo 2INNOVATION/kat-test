@@ -1,0 +1,218 @@
+CIA	Sottoposto a merge	city	Ore diurne	Ore notturne	Ore totali	02/11	03/11	04/11	05/11	06/11	07/11	08/11	09/11	10/11	11/11	12/11	13/11	14/11	15/11	16/11	17/11	18/11	19/11	20/11	21/11	22/11	23/11	24/11	25/11	26/11	27/11	28/11	29/11
+CIA90047	Cedro Luca	Torino	64	0	64	4	4	4						4		4	4		4	4	4	4					4		4	4	4	8
+CIA90048	Cedro Elena	Torino	70,5	3,5	74	4	4	4	4	4			4	4		4	4		4	4	4	4				6	4		4	4	4
+CIA90049	Cedro Davide	Torino	61,5	9,5	71	4	4		4	4				5		4	4		4	4	6	4					4		4	4	6	6
+CIA90050	Cedro Marta	Torino	52,25	2,5	54,75	5	0,25		0,25	5		6	6	0,25	5					0,25		0,25	6	4			0,25	6	6	4	0,25
+CIA90051	Cedro Simone	Torino	97,5	0	97,5	4	6	6	4	4			6	6		4	4		4	5,5	4	4			6	6	4		4	4	6	6
+CIA90052	Cedro Laura	Torino	70	8	78	5	6	5	5	5			6	6		4,5	5		4	6	4				1,5		6		5	4
+CIA90053	Cedro Matteo	Torino	43,5	29	72,5	2,5	4		4	4		4	4	4	4			4	6	4		4		4			4	4	4	4	4
+CIA90054	Cedro Anna	Torino	71,5	6	77,5	4	8		8	4		6	5	5	6			0,5									6	8	8	4	5
+CIA90055	Cedro Fabio	Torino	81	2	83	4		4	4	4	4		4	4	4	4	4			4	4		4	5		6	4		4			6	6
+CIA90056	Cedro Silvia	Torino	54	4	58	4		0,25	0,5	1,5	6		6	0,25	6	0,25	0,25			8	0,25		1,5	0,5		6	0,5	4,25				6	6
+CIA90057	Cedro Giorgio	Torino	58	0	58	4		4	4	4	4		4	4	4		4			4	4										8		6
+CIA90058	Cedro Irene	Torino	24,83333333	0	24,83333333	4	0,25	1,25	4				6	6		0,25	0,25			0,25	0,25	0,5							1,083333333	0,5	0,25
+CIA90059	Cedro Stefano	Torino	63,5	8	71,5	4		4	4	6	8		6	6	4	5	5			4	5			4	6,5
+CIA90060	Cedro Valeria	Torino	46,5	44	90,5	4	4	6				5	6		4	4	6	6		6	4		5	6,5		6		6		6			6
+CIA90061	Faggio Marco	Torino	17,68333333	0	17,68333333	0,266666667		0,25	0,25	4			0,25	0,25	0,25	4	0,25			0,25	0,25		0,25	2,416666667		4		0,25	0,25	0,25
+CIA90062	Faggio Giulia	Torino	29	0	29	4	4		4	4		4	4	4	1
+CIA90029	Betulla Davide	Torino	1	0	1																									0,5	0,5
+CIA90063	Faggio Paolo	Torino	33	54	87								4		4	6	6	6		6	6	6	5	6			8	6		6	6		6
+CIA90064	Faggio Sara	Torino	35,5	65,5	101	4	4		4	6		6	4	4	4			4	6	6		6	6	6	5		6	6	4	4	6
+CIA90065	Faggio Andrea	Torino	56	8	64								4	4	4	4	4			4	4		4	4		4	4	4	4			6	6
+CIA90066	Faggio Chiara	Torino	73	0	73	4		4	6	6	4		4	4	6	6	4			5	4						4	8	4
+CIA90067	Faggio Luca	Torino	27	3,5	30,5	0,25		0,25	6		4		6	0,5	0,25	0,25	0,25			0,25	0,5											6	6
+CIA90068	Faggio Elena	Torino	34,5	18	52,5			4	4	4			4	6	4		4									4	4	6	4,5				4
+CIA90069	Faggio Davide	Torino	97	0	97	5		5	4	5	6		6	8	4	4	6			8	4						6	8	4			8	6
+CIA90070	Faggio Marta	Torino	34,5	20,5	55	4						5	4	4	4			6	6	4		4						6	4		4
+CIA90071	Faggio Simone	Torino	16,5	73,5	90	6	6	5				5	4		6	6				4	6		6		6		6	6		6	6		6
+CIA90012	Abete Laura	Torino	30	40	70	4		4							4	4	4			6	6	4	6	4			4	4		6	6		4
+CIA90072	Faggio Laura	Torino	75	7	82		4	4			6	4			4	4	4	6		4	4	4	4	6			4	8		4	4		4
+CIA90073	Faggio Matteo	Torino	6	0	6	0,25	0,25	0,25			4	0,25	0,25		0,25	0,25	0,25
+CIA90038	Betulla Irene	Torino	1,916666667	0,083333333	2											0,5		0,5									0,5	0,5
+CIA90018	Abete Irene	Milano	93	0	93	6		4	6	6						6	4		5	6	6	4			8	4	8		6	8	6
+CIA90074	Faggio Anna	Torino	20	64	84	6		4	4	4	6		4	4	6	4				6	6		6			6	6	4	4				4
+CIA90075	Faggio Fabio	Torino	12	88	100	6	4		6	6		6	6	6	4			6	6	6		6	6	6	6		6	8
+CIA90076	Faggio Silvia	Torino	67	14	81	5	4		4	5		6	5	5	6							4	6	6	4		4	7	4	6
+CIA90077	Faggio Giorgio	Palermo	75	0	75	4		4	4	4	4		4	4	4	4	4			4	4		4	6		4	5	4	4
+CIA90078	Faggio Irene	Torino	69	0	69	4	4				4	4	4		4	4	4			4	5	4	4	4			4			4	4		4
+CIA90079	Faggio Stefano	Torino	26,5	24	50,5	4	0,25	0,5	4	0,25			0,25	0,25			6		6	0,25	0,25	0,25			6	6			0,25	4	6	6
+CIA90080	Faggio Valeria	Torino	67	0	67								4	4	4				6	4		4	4	6	6		4	6	4	5	6
+CIA90006	Abete Chiara	Torino	26	64	90	4		4							4	6	6	6		6	6	6	8	6			6	4		6	6		6
+CIA90081	Frassino Marco	Torino	64	14	78	4	5					4	4		4	4	4			4	4	5	6	6			4	8		4	8
+CIA90082	Frassino Giulia	Torino	73	13	86			4	4	4	8		6	4	4	4	6			4	6		4	8		6	4	6	4
+CIA90083	Frassino Paolo	Milano	39,5	0	39,5	3,5	4	4														4			4		4		4	4	4	4
+CIA90084	Frassino Sara	Torino	60	16	76	4		4	4	4			4	4	4	4	4			4	4		4			6	4	4	4			6	4
+CIA90085	Frassino Andrea	Torino	77	0	77	5	5	5	5				6	4		4	4			6	4	6					5		5	5	8
+CIA90086	Frassino Chiara	Torino	57	10	67	4			4	4				4	4		6			4	4		4	4			6	5	4			6	4
+CIA90001	Abete Marco	Torino	50,25	8	58,25	4		4	4	4	4					0,25				4	4		4			6	4	4	4			4	4
+CIA90020	Abete Valeria	Torino	66	6	72		4		4	4		4	6	4	4					4		4	4	4	4		4	4	4	6	4
+CIA90016	Abete Silvia	Milano	88,25	0	88,25	4							7	6		4	3,5		4	6	6	4			8	8			6	7,75	6	8
+CIA90087	Frassino Luca	Torino	68	12	80				4	4	4		4	4	4	4	4			4	4		4	4		6	4	8	4			6	4
+CIA90088	Frassino Elena	Torino	45	32	77	4	4		4	4		4	4	4	5							6	6	4	6		4	6	6	6
+CIA90089	Frassino Davide	Torino	66	0	66	4	4	4			4	4	5							4	4	4	4	4			4	5		4	4		4
+CIA90090	Frassino Marta	Torino	67,5	18	85,5	4	4	4					5		6	4	4			3	6,5	4	4	6			5	8		6		6	6
+CIA90091	Frassino Simone	Torino	42,5	28,5	71	4	4		4	4					4				4	5		5	5	4	6		4	6	6	6
+CIA90092	Frassino Laura	Palermo	84	18	102	4	4		8	4		6	4	4	4			6	6	4		4	8	7	5		4	6	4	6	4
+CIA90093	Frassino Matteo	Torino	46,5	20	66,5	4	4							4	4			4	4,5	4		4	6	4	4		4	4	4	4	4
+CIA90094	Frassino Anna	Milano	82	0	82	4	4	4	4	4			4	4		4	4		4		4	4			4	4	6		4	4	4	8
+CIA90095	Frassino Fabio	Milano	77,5	0	77,5	4	4	4	4	4			4	4		2	4		4	4	4	4			4	4	4		4	4	4	3,5
+CIA90011	Abete Simone	Torino	48	13	61	4		4	4	4	8		4	4	4	5	6										6	4	4
+CIA90096	Frassino Silvia	Palermo	66	3	69	4	4			4		4	4					6	4	4		4	5				4	8	4	6	4
+CIA90097	Frassino Giorgio	Torino	58,5	41	99,5	4	4	4			6	6	4		2	4	4	8		4	4	6	4	7,5			6	4		6	6		6
+CIA90098	Frassino Irene	Torino	44	2	46	4	4	4	4	4			4			4				4	4										4	6
+CIA90099	Frassino Stefano	Torino	14	2	16																	4								4	4	4
+CIA90100	Frassino Valeria	Milano	96	0	96	4	4	4	4	4			4	5		4	3,5		4	4		4			8	8	6		4	8	5,5	8
+CIA90101	Larice Marco	Torino	16,16666667	0	16,16666667	0,25			0,5	0,5					0,25	0,25	0,25			0,25	0,25		0,5	2,416666667			0,25	0,25	0,25			6	4
+CIA90102	Larice Giulia	Torino	70	11	81	4		4	4	4	5		4	4	4	4	4			4	4		4	6		6	4	4	4			4
+CIA90103	Larice Paolo	Milano	80	0	80	4				4			5	4		4	4		4	6	6	4			4	8	7		4		6	6
+CIA90104	Larice Sara	Milano	76,5	0	76,5	6	6		4	4			6	6		4	4		4			4			4	4,5	6			4	4	6
+CIA90105	Larice Andrea	Milano	1,5	0	1,5														0,25	0,25	0,25	0,25			0,25	0,25
+CIA90106	Larice Chiara	Torino	39	25	64	4	4	4			4	4	4								4	6	4	4			4	6		4	4		4
+CIA90107	Larice Luca	Palermo	104	0	104	5	5		5	5			5	5		5	8			6	6	6		8	4		5	8	4	8		6
+CIA90009	Abete Davide	Palermo	78	4	82	4	4		6	6		4								4		4	6	6	8		6	8	4	4	8
+CIA90108	Larice Elena	Palermo	75,5	1	76,5	4	4		4	2,5		4		4	4					4		6	5	6	6		4	6	4	5	4
+CIA90109	Larice Davide	Palermo	62	2	64	4	4		4	4		4	4	4				4	4	4			4		4		4		4	4	4
+CIA90110	Larice Marta	Torino	15	62,5	77,5								4	6		4,5	4		6	4	6	5			6	6	6		6	4	4	6
+CIA90111	Larice Simone	Torino	44	12	56	4	4	4	4	4			4	6					4								4		4	4	4	6
+CIA90112	Larice Laura	Torino	35,5	3	38,5	4	4	4					4							4	4						3			4	3,5		4
+CIA90113	Larice Matteo	Torino	27	29	56								4	4	4	4				4	4		4	4		4	4	4	4			4	4
+CIA90114	Larice Anna	Palermo	88	0	88	4		4	4	4	6		4	4	4	4	8			4	4		4	4		4	4	6	4			4	4
+CIA90115	Larice Fabio	Torino	54,5	17	71,5					4	6		4	4	4	4,5	4			6			4	4		6	6	4				6	5
+CIA90116	Larice Silvia	Torino	54,5	16	70,5	4		4	4	4	5		4	4	4	4,5	4			4	6		5	6		8
+CIA90117	Larice Giorgio	Palermo	91,5	2,5	94	4	4		6	6		4	6	4	4			4	6	4			6	4	6		4	6	6	6	4
+CIA90118	Larice Irene	Palermo	103,5	0,5	104	6	4		6	4		6	4	6	4			8	4	4		4	4	6	6		4	8	4	6	6
+CIA90119	Larice Stefano	Palermo	95,5	0	95,5	5	4,5		5	5		4	5	4	5			6	4	4		4	6	4	6		5	6	5	4	4
+CIA90120	Larice Valeria	Palermo	52	0	52					4	4	4						4	4			4	4	4	4			4	4	4	4
+CIA90121	Olmo Marco	Torino	36	47	83	4		4	4	4	6		4	4		4				4	6		6		6	6	5		6			4	6
+CIA90122	Olmo Giulia	Palermo	64	28	92	4	4	4			6	6	6		6	4	4	4		5	4	4	5				4	8		6	4		4
+CIA90123	Olmo Paolo	Palermo	79,5	3,5	83	4	4		4	4		4		4	4			6	4	4		4	4	6	5		4	4	4	4	6
+CIA90124	Olmo Sara	Palermo	76	0	76	4	4	4			4	4	4		4	4	4	4		4	4	4	4	4				4	4	4			4
+CIA90125	Olmo Andrea	Palermo	62	24	86	4					6	6	6		4	4	4	6		4	4	4	4	6			4	4		4	4		8
+CIA90126	Olmo Chiara	Palermo	66	0	66	4		4	4	4	8		4	4	5	4	4						4	5	4			4	4
+CIA90127	Olmo Luca	Milano	72,5	0	72,5	4	4	4					4	4		4	4		4	4	3,5	4			4	4	4		4	5	4	4
+CIA90128	Olmo Elena	Torino	6,5	61,5	68								6	4	4				4	6		6	6	6	6		4		6	4	6
+CIA90129	Olmo Davide	Palermo	80	0	80	4	4	4			4	4	4		4	4	4	4		4	4	4	4	4			4	4		4	4		4
+CIA90130	Olmo Marta	Palermo	89	0,5	89,5	4		6	6	4	4		6	6		4	4			4	4	4	4	6			4	4	5,5		6		4
+CIA90008	Abete Elena	Palermo	86	4	90	4	4	6			6	4	4		4	4	6	6		6	6	6					4	4		4	8		4
+CIA90131	Olmo Simone	Torino	76	4	80	5	4	4			4	4	4		4	4	4	5		5	4	4	4	4				4		4	5		4
+CIA90132	Olmo Laura	Torino	32	4	36		4	4							4	4	4				4	4		4			4
+CIA90133	Olmo Matteo	Torino	81	2	83		4	4			8	4	5		4	4	4	6		4	4	4	4				4	5		6	4		5
+CIA90134	Olmo Anna	Torino	44,5	41,5	86	4		4	4	4			4	4	4	4				4	6		4	6	6		4	6	6			6	6
+CIA90135	Olmo Fabio	Torino	30	56	86	4		6	4	4	4		4	4	6					4	4		4	6		4	4	6	6			6	6
+CIA90136	Olmo Silvia	Torino	46	14	60	4	4	4	4	4			4	4			4		4	4	4	4			4	4	4
+CIA90137	Olmo Giorgio	Palermo	77,5	3,5	81	4			4	4		4	6	4	4			4	4	4		4	5	6	4		4	4	4	4	4
+CIA90138	Olmo Irene	Palermo	59,5	0,5	60	4		4	4	4	4		4	4	4	4											4	8	4			4	4
+CIA90139	Olmo Stefano	Palermo	71	2	73	4		4	4	4	6		4	4	4	4	4			4	4		4	4		4	6	5
+CIA90140	Olmo Valeria	Palermo	67,75	0	67,75	4	4		4			4	4	3,5	4				4	4		4	4	4	4		4	4	4	4	0,25
+CIA90141	Ontano Marco	Palermo	46	22	68	4			4	4		4								6		6	4	6	6		4	6	6	4	4
+CIA90142	Ontano Giulia	Palermo	59	4	63	4			4	4		4	4							4		4	4	4	5		4	4	4	6	4
+CIA90143	Ontano Paolo	Palermo	40	10	50	4														4		4	4	4	4		6	8	4	4	4
+CIA90144	Ontano Sara	Torino	48,5	11,5	60				4	4			6	4	4					4		4	4	4			4	4	4	4	6
+CIA90145	Ontano Andrea	Torino	38	46	84			6	6	6	4		6	4	4	4	4			4	4		4	4		6		4			4	6	4
+CIA90146	Ontano Chiara	Torino	39,5	49,5	89	4	6	4	4					6		6	6		4	4	4	6			6	6	4		4	6	4	5
+CIA90147	Ontano Luca	Torino	18	18	36	4		6	4																		6		4			6	6
+CIA90148	Ontano Elena	Torino	60	4	64	4		4	4	4			4	4	4	4	4			4	4		4	4			4	4	4
+CIA90149	Ontano Davide	Torino	17,25	6	23,25	0,25	0,5				5	4	0,25		0,25	0,25	0,25	6									1,25	4,25	0,5	0,25	0,25
+CIA90150	Ontano Marta	Torino	16	54	70	4	6	4					4		4	4	6			4	6	6	4	4			4			4	6
+CIA90151	Ontano Simone	Torino	52	0	52	4						4						4	4			4	4	4	4		4	4	4	4	4
+CIA90152	Ontano Laura	Palermo	79	9	88	4		4	4	4	4		6	4	4	4	4			4	4		4	5		4	6	5	4			4	6
+CIA90153	Ontano Matteo	Palermo	48	0	48		4	4					4			4	4		4	4	4	4			4	4						4
+CIA90154	Ontano Anna	Torino	52,5	21	73,5	4	4	4	2				4	5		4			4	5					8	8	5,5			4	4	8
+CIA90155	Ontano Fabio	Palermo	82	0	82	4	4	4	4	4			4	4	4	4	4			4	4	5	4	4			4	5	4	4	4
+CIA90156	Ontano Silvia	Torino	4	70	74	6	6		6	4		6	4	4	4			4	6								6	4	4	4	6
+CIA90157	Ontano Giorgio	Palermo	50	38	88	4	4		4	4		4	4	4	4			6	6	4		4	4	4	6		4	4	4	6	4
+CIA90005	Abete Andrea	Palermo	76	0	76	4	4	4	4	4			4	4	4	4	4			4	6	4					4	6	4			4	4
+CIA90010	Abete Marta	Torino	82,5	2	84,5	3,5	4	4			8	4	4		5	4				4	4	4	5	5			4	8		6	8
+CIA90158	Ontano Irene	Torino	57	10	67	4		4	4	4	8		4	4	4	4					4		6	6		5	6
+CIA90159	Ontano Stefano	Milano	64	0	64	4	4	4	4	4			4	4		4	4			4	4	4					4		4	4	4
+CIA90160	Ontano Valeria	Torino	79	2	81	4		4	4	4	8		4	4	4	4	4			5	4		4	4		6	6	4	4
+CIA90019	Abete Stefano	Torino	61	5	66	4	4		4	4		4	4	4						4		4	4	4	6		4	4	4		4
+CIA90161	Pino Marco	Palermo	79	0	79	4	4		4	4		4	4	4	4			4	4	4		4	4	4	4		4	4	3	4	4
+CIA90162	Pino Giulia	Torino	28	12	40	0,25	0,5	4			5	4	0,25		6	0,25	0,25	5		0,25	0,25	0,5	0,5	0,25			0,25	0,25		4	0,25		8
+CIA90004	Abete Sara	Torino	16,5	2	18,5								0,25	0,25	0,25			6	4	0,25		0,5	0,25	0,25			1,25	0,25	0,25	4,25	0,5
+CIA90163	Pino Paolo	Palermo	72	10	82	4	4	4	4	4			4	4		4	4		4	4	4	4			6	4	4		4	4	4	4
+CIA90164	Pino Sara	Palermo	71	0	71	4	4	4			5					4	4	4		4	4	4	5	4			5	4		4	4		4
+CIA90165	Pino Andrea	Palermo	68	2	70	4		4	4	4	4		4	4	4	4	4			4	4						4	6	4			4	4
+CIA90166	Pino Chiara	Palermo	66,5	23,5	90	4	4	4	4	4			6	6		4	4		4	4	4	4			8	6	4		4	4	4	4
+CIA90167	Pino Luca	Torino	38	38	76		4	4	4	6				4	4	6	4				4	4	4	6				6	4	6	6
+CIA90014	Abete Anna	Maglie	85	0	85	4	4	4			4	4	4		4	4	4	4		4	4	4	4	4			6	6		4	4		5
+CIA90007	Abete Luca	Palermo	82,5	7,5	90	4	4	4	4	4			4	4		4	4		6	6	4	4			4	4	6		4	4	8	4
+CIA90168	Pino Elena	Palermo	30,5	0	30,5	4			4	4			3	4	4					3,5	4
+CIA90169	Pino Davide	Torino	68,5	18,5	87	5	5	5	4	5						5	4		5	4	5	4			6	6	4		4	4	4	8
+CIA90170	Pino Marta	Palermo	48	0	48	4					6	4	4		4	4	4	6		4											4		4
+CIA90171	Pino Simone	Palermo	53	42	95	6					4	6	6		4	4	8	6		6	6		5	4			4	8		6	8		4
+CIA90172	Pino Laura	Torino	113	0	113	6	6	6	6	5			6	6	6	6	6				6	6	6	6			6	6	6	6	6
+CIA90017	Abete Giorgio	Palermo	92	12	104	4	4		4	4	8		4	4	4	4	8			4	4		4	6		8	6	5	5			6	8
+CIA90173	Pino Matteo	Maglie	91	0	91	4	4	4			6	4	4		4	4	4	4		6	4	4	6	6			4	5		4	6		4
+CIA90174	Pino Anna	Palermo	51	8	59	4			4	4			4	4					4	4	4	4					4		4	5	4	6
+CIA90175	Pino Fabio	Palermo	65	6	71	4		4	4	4	5		4	4	4	4	4			4	4						6	4	4			4	4
+CIA90176	Pino Silvia	Milano	16	0	16		4	4	4	4
+CIA90177	Pino Giorgio	Milano	80	0	80	4	4	4	4	4			4	4		4	4		4	6	4	4							4	8	6	8
+CIA90178	Pino Irene	Palermo	64	0	64	4	4	4			6	4	4		4	4	4	6									4	4		4	4		4
+CIA90179	Pino Stefano	Palermo	65	0	65	4	4	4	4	4			4	4	4	4	5							4			4	4		4	4		4
+CIA90180	Pino Valeria	Palermo	72	0	72	4	4	4	4	4			4			4	4	4		4	4		4	4			4	4		4	4		4
+CIA90181	Platano Marco	Palermo	42	0	42	4	4	4			4				4	4											4	6			4		4
+CIA90182	Platano Giulia	Palermo	58	0	58	4			4	4			4	4		4	8		4								4		4	6	4	4
+CIA90183	Platano Paolo	Palermo	75	0	75	4	4	4	4	4			4	3		4	4		4	4	4	4				4	4		4	4	4	4
+CIA90184	Platano Sara	Palermo	82	0	82	4	4	4	4			4	4	4	4	4	4			4	4	4	4	4			5		4	5	4	4
+CIA90185	Platano Andrea	Palermo	69	0	69	4	4	4	4	4			4	4		4	5		4	4	4	4							4	4	4	4
+CIA90186	Platano Chiara	Milano	68	0	68	4	4	4	4	4			4			4	4		4	6	4						6		4	4	4	4
+CIA90187	Platano Luca	Milano	70	0	70	4	4	4	4	4			4	4		4	4		4	4	4				4		4		6	4	4
+CIA90188	Platano Elena	Milano	80	0	80	4	4	4	4	4			4	4		4	4		4	4	4	4			4	4	4		4	4	4	4
+CIA90189	Platano Davide	Milano	97,5	0	97,5	4	4	4	4	6			5	6		4	4		5	4	6	4			6	7,5	4		6	4	4	6
+CIA90190	Platano Marta	Milano	57	0	57	4	4	4	4	4			4	4		4			4	4	4	5			4	4
+CIA90191	Platano Simone	Milano	40	0	40	4							4	4		4			4	4	4									4	4	4
+CIA90192	Platano Laura	Milano	98	0	98	6	4	4	6	4			6	4		4	6		4	6	4	4			6	6	4		6	4	4	6
+CIA90193	Platano Matteo	Milano	48	0	48			4		4			4	4		4						4			4		4		4	4	4	4
+CIA90194	Platano Anna	Milano	85	0	85		4	4	6	6			5	6		4				6	6	4			4	6	4		6	4	4	6
+CIA90013	Abete Matteo	Milano	86	0	86	4	4	4		6			4	6		4	4		6	4	6	4			6	4	6		6	4	4
+CIA90195	Platano Fabio	Milano	84	0	84	4	4	4	4	4			4	4		4	4			4	5	4			6	5	4		4	6	4	6
+CIA90196	Platano Silvia	Milano	80	0	80	4	4	4	4				4	4		4	4		4	4	4	4			4	4	4		4	4	4	8
+CIA90197	Platano Giorgio	Milano	70	0	70		4	4	4	4			4	4		4	4		4			4			4		6		4	6	4	6
+CIA90198	Platano Irene	Milano	60	0	60	4	4	4	4				4	4		4	4			4	4	4					4		4	4	4
+CIA90199	Platano Stefano	Milano	52	0	52	4	4	4	4	4				4		4	4			4	4	4			4		4
+CIA90200	Platano Valeria	Palermo	76	0	76	4		4	4	4	4		6	4	4	4	4			4	4			6			4	4	4			4	4
+CIA90201	Pioppo Marco	Milano	34	0	34		4		5	4				4		4			4		4				5
+CIA90202	Pioppo Giulia	Milano	83	0	83	4	4	4		4			4	5		4	4		4	4	4	4			6	6	4		4	4	4	6
+CIA90203	Pioppo Paolo	Milano	72	0	72	4	4	4	4	4			4	4		4	4		4	4	4	4			4	4	4		4	4
+CIA90204	Pioppo Sara	Milano	74	0	74	4	4	4	4				4	4		4	4		4	4	4	4			4	4	4		4	4	2	4
+CIA90205	Pioppo Andrea	Milano	92	0	92	6	6	4	4	4			6	4			6		4	4	4	4			6	6	4		6	4	4	6
+CIA90206	Pioppo Chiara	Milano	62	0	62	4	4	3	4	4				4		4	3		4	4	4	4							4	4	4	4
+CIA90207	Pioppo Luca	Milano	100,5	0	100,5	6	6	4	4	4			6	6		4	4		4	6	6				4	8	8		4	6,5	4	6
+CIA90208	Pioppo Elena	Milano	60	0	60		4	4	4	4											4	4			6	8	4		4	4	4	6
+CIA90209	Pioppo Davide	Torino	65	3	68	4		4	4	4			4	4		4	4			4	4		4	4		4	4		4			4	4
+CIA90210	Pioppo Marta	Palermo	66	0	66	4		4	4	4	6									4	4		6	4	4		4	6	4			4	4
+CIA90211	Pioppo Simone	Palermo	86	0	86	4			4	4		4	4	4	4			6	4	4		4	4	6	4		4	4	4	6	8
+CIA90212	Pioppo Laura	Palermo	62	26	88	4	6		6	6		4	4	4	4			6	4	4		4	4	4	4		4	4	4	4	4
+CIA90213	Pioppo Matteo	Palermo	75	16	91	4	4		4	4		4	4	4	4			8	4	6		4	5	4	4		6	6	4	4	4
+CIA90214	Pioppo Anna	Maglie	71,5	0	71,5	4	4	4			6	4								4	4	4	5	4			5	8		6	4		5,5
+CIA90215	Pioppo Fabio	Maglie	67	0	67	4	4	4			8	4	4		4	4	4	6		4	4	5	4	4
+CIA90216	Pioppo Silvia	Maglie	60	0	60	4	4	4			6											4	4	4			6	8		6	6		4
+CIA90217	Pioppo Giorgio	Maglie	91	0	91	4	4	4			6	5	4		4	4	4	6		5	4	4	4	6			4	4		4	5		6
+CIA90218	Pioppo Irene	Maglie	68,25	0	68,25	4	4	4									4	6		4	4	4	5	6			4	5	4	6	4,25
+CIA90219	Pioppo Stefano	Maglie	85	0	85	4	4	4			8	4	4		4	4	6	4			6	4	4	4			4	5		6	6
+CIA90220	Pioppo Valeria	Maglie	12	0	12	4	4	4
+CIA90221	Quercia Marco	Palermo	82	0	82	4	4	4			4	4	4		4	4	5	6		4	4		4	6			5	4		4	4		4
+CIA90222	Quercia Giulia	Torino	87	11,5	98,5	6	6			6		6	6	6	6			6	6	2,5				6	6		6	6	6		6	6
+CIA90223	Quercia Paolo	Torino	40	0	40	4	4	4	4	4			4	4		4	4		4
+CIA90002	Abete Giulia	Palermo	47,5	27,5	75								4	4	6			6	5	4		5	5	5	6		5	5	5	6	4
+CIA90224	Quercia Sara	Maglie	94,5	0	94,5	5	4	4			6	4	4		4	4	6	6		4	4	4	5	4			4	6		5	6,5		5
+CIA90003	Abete Paolo	Maglie	94	0	94	4	4	4			6	4	4		4	4	8	6		4	4	4	4	5			6	5		5	5		4
+CIA90225	Quercia Andrea	Maglie	88	0	88	4	4	4			5	4	4		4	4	6	4		5	4	4	4	6			5	4		5	4		4
+CIA90015	Abete Fabio	Maglie	93,5	0	93,5	4	4	4			8	4	4		4	4	5	6		4	4	4	4	4			5	6		5	6		4,5
+CIA90226	Quercia Chiara	Maglie	88	0	88	4	4	4			6	4	4		4	4	4	6		4	4	4	4	5			4	4		5	6		4
+CIA90227	Quercia Luca	Palermo	66	0	66	4	4	4	4	4					4		4			4	4	4	4	3			4	4	3	4	4
+CIA90228	Quercia Elena	Palermo	68	0	68	4	4	4	4	4			4	4	4	4	4							4			6	6	4	4	4
+CIA90229	Quercia Davide	Palermo	80	0	80	4	4	4	4	4			4	4	4	4	4			4	4	4	4				4	6	4	6	4
+CIA90230	Quercia Marta	Torino	103	1	104	8	4		6	8		6	5	5	6					5		5	6	8			6	8	6	6	6
+CIA90231	Quercia Simone	Torino	10,5	0	10,5	0,5	5		0,5	0,5		0,5	0,5	0,5	0,5												0,5	0,5		0,5	0,5
+CIA90232	Quercia Laura	Torino	76,5	23	99,5	5	5		5	5		5	5	5	5			6				5	5	6,5	5		5	8	5	6	8
+CIA90233	Quercia Matteo	Torino	70	22	92								5	8	5			6	6	6		6	8	4	8		4	8	8	5	5
+CIA90234	Quercia Anna	Maglie	76,5	0	76,5		4	4			4	4	4		4	4	4	4		4	4	4	4	4			4	4		4	4		4,5
+CIA90235	Quercia Fabio	Maglie	62	0	62	4	4	4			6	4	4		4	4	4	4		4	4	4	4	4
+CIA90236	Quercia Silvia	Maglie	62	0	62	4	4	4			4	4	4		4	4	4	4		4	4	4	4	6
+CIA90237	Quercia Giorgio	Maglie	99	0	99	4	4	4			8	4	4		4	4	8	6		4	6	5	4	4			4	6		4	6		6
+CIA90238	Quercia Irene	Palermo	81	0	81	4	4		4	4		4	4	4	4			6	4	4			5	6	4		4	4	4	4	4
+CIA90239	Quercia Stefano	Maglie	86,5	0	86,5	4	4	4			8	4	4		4	4	6	4		4	4	4	4	4				4		6	6		4,5
+CIA90240	Quercia Valeria	Maglie	86	0	86	4	4	4			7	4	4		4	4	4	4		4	4		4	6			5	4		6	4		6
+CIA90241	Salice Marco	Maglie	83	0	83	4	4	4			4	4	4		4	4	4	6		4	4	4	4	4			4	4		4	4,5		4,5
